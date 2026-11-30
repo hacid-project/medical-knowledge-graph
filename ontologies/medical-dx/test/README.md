@@ -7,8 +7,8 @@ This folder includes ontology test cases defined according to the OWLUnit specif
 First, obtain a local copy of this repository:
 
 ```bash
-git clone https://github.com/hacid-project/knowledge-graph.git
-cd knowledge-graph/ontologies/medical-dx
+git clone https://github.com/hacid-project/medical-knowledge-graph.git
+cd medical-knowledge-graph/ontologies/medical-dx
 ```
 
 ## 2. Download OWLUnit

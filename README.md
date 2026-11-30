@@ -1,39 +1,46 @@
-# knowledge-graph
+# medical-knowledge-graph
 
-This repository contains resources, data, and tooling for building and evaluating domain-specific knowledge graphs within the HACID project.
+Resources, data and tooling for the medical diagnostics knowledge graph of the
+[HACID project](https://www.hacid-project.eu/) (Hybrid Human Artificial Collective Intelligence in Open-Ended
+Domains).
 
 ## Overview
 
-The HACID project focuses on developing hybrid human–AI collective intelligence systems for decision support in complex, open-ended domains such as **medical diagnostics** and **climate services**. A core component of this approach is the construction of **case knowledge graphs (CKGs)** and **domain knowledge graphs (DKGs)**, which integrate heterogeneous data sources into a structured, semantically rich representation.
+The HACID project develops hybrid human–AI collective intelligence systems for decision support in complex,
+open-ended domains, such as **medical diagnostics**. A core component of this approach is the construction of
+**case knowledge graphs (CKGs)** and **domain knowledge graphs (DKGs)**, which integrate heterogeneous data sources
+into a structured, semantically rich representation. This repository holds the materials of the medical diagnostics
+case: its ontology and its alignments to SNOMED CT, the extraction of medical concepts from Wikidata, and the
+RDF generation.
 
-This repository provides materials related to the creation, population, and validation of such knowledge graphs.
+> **Status (2026-11-30): prepared, not yet in use.** The medical ontology is still published from
+> [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph). The w3id.org rule of
+> `https://w3id.org/hacid/onto/mdx` will point here once this repository is public and the pull request that moves it
+> is merged.
 
 ## Contents
 
-* **Ontology definitions** – schemas and vocabularies used to model domain knowledge
-* **Data sources** – structured and semi-structured datasets used to populate the graph
-* **RDF generation** – scripts and pipelines for transforming data into RDF triples
-* **Evaluation artifacts** – test cases for assessing the ontologies wrt competency questions 
+| Path | Content |
+|:--|:--|
+| [`ontologies/medical-dx/`](ontologies/medical-dx/) | The medical diagnostics ontology (`mdx.owl`, `https://w3id.org/hacid/onto/mdx`), its patterns and alignments, the full merged version, diagrams and OWLUnit test cases |
+| [`ontologies/medical-ontology.owl`](ontologies/medical-ontology.owl), [`.graphml`](ontologies/medical-ontology.graphml) | The first draft of the medical ontology (2023, `https://w3id.org/hacid/medical/onto/`) and its diagram |
+| [`Wikidata Extraction/`](Wikidata%20Extraction/) | Scripts and results of the extraction of medical concepts (diseases, findings, procedures, anatomical structures, substances) from Wikidata |
+| [`code/`](code/) | An RML mapping (`rml_humandx.ttl`) and a notebook on the labels of the medical concepts (`HACID_MDX_Labels.ipynb`) |
 
-## Methodology
+The ontologies it builds on, the HACID top-level and core modules, are in
+[`hacid-project/hacid-ontologies`](https://github.com/hacid-project/hacid-ontologies).
 
-The knowledge graphs in this project rely on Semantic web standards (e.g., RDF, OWL), build on modular and reusable ontology components, and are developed using a combination of:
+## History
 
-* Top-down ontology engineering and design patterns
-* Bottom-up data integration from multiple sources
+This repository was split from [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph)
+with `git filter-repo`, keeping the history of these folders. Pull request numbers in the old commit messages refer
+to that repository. The other parts of that repository moved to
+[`hacid-project/hacid-ontologies`](https://github.com/hacid-project/hacid-ontologies) (top-level and core ontologies),
+[`hacid-project/vds`](https://github.com/hacid-project/vds) (the data module, now VDS),
+[`hacid-project/cliso`](https://github.com/hacid-project/cliso) (CCSO, now CliSO) and
+[`hacid-project/dnswf`](https://github.com/hacid-project/dnswf) (the workflow pattern); the climate services
+knowledge graph is [`hacid-project/climate-change-kg`](https://github.com/hacid-project/climate-change-kg).
 
-These approaches ensure consistency, interoperability, and scalability across domains.
+## Licence
 
-## Ontologies
-
-The `ontologies` folder contains the core semantic models used to define and structure HACID knowledge graphs.
-
-### What’s inside
-
-This folder includes:
-
-* **Core / upper-level ontologies** – High-level, reusable concepts and properties that provide a common semantic foundation across the knowledge graph.
-
-* **Cross-domain foundational modules** – Modular ontology components that capture specific subdomains or knowledge areas, designed to be reused and combined into larger ontology networks.
-
-* **Domain ontologies** – Specialized models describing application domains (medical diagnostics and climate services), defining domain-specific entities, relationships, and constraints.
+[CC BY 4.0](LICENSE).
