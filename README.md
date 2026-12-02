@@ -13,10 +13,10 @@ into a structured, semantically rich representation. This repository holds the m
 case: its ontology and its alignments to SNOMED CT, the extraction of medical concepts from Wikidata, and the
 RDF generation.
 
-> **Status (2026-11-30): prepared, not yet in use.** The medical ontology is still published from
+> **Status (2026-12-02): not yet in use.** The medical ontology is still published from
 > [`hacid-project/knowledge-graph`](https://github.com/hacid-project/knowledge-graph). The w3id.org rule of
-> `https://w3id.org/hacid/onto/mdx` will point here once this repository is public and the pull request that moves it
-> is merged.
+> `https://w3id.org/hacid/onto/mdx` will point here once the pull request that moves it is merged (the file is the
+> same).
 
 ## Contents
 
